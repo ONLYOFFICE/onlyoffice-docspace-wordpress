@@ -8,8 +8,8 @@
  * Plugin URI:        https://github.com/ONLYOFFICE/onlyoffice-docspace-wordpress
  * Description:       Add ONLYOFFICE DocSpace on page
  * Version:           3.1.0
- * Requires at least: 5.7
- * Requires PHP:      7.4
+ * Requires at least: 6.2
+ * Requires PHP:      8.0
  * Author:            Ascensio System SIA
  * Author URI:        https://www.onlyoffice.com
  * License:           GNU General Public License v2.0
