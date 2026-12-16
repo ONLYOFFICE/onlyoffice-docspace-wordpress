@@ -54,7 +54,7 @@ msgstr "Substituir"
 
 #: onlyoffice-docspace-wordpress-block/build/index.js:1
 msgid "Select room"
-msgstr "Selecione o quarto"
+msgstr "Selecionar sala"
 
 #: onlyoffice-docspace-wordpress-block/build/index.js:1
 msgid "Select file"
