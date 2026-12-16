@@ -1,7 +1,11 @@
 # Change Log
 
+## [Unreleased]
 ## Added
 - support for two-factor authentication when connecting to ONLYOFFICE DocSpace
+
+## Changed
+- the path to the allow list in the connection settings hint: Developer Tools - Embed SDK
 
 ## 3.1.0
 ## Added

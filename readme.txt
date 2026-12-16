@@ -16,7 +16,7 @@ With ONLYOFFICE DocSpace plugin, you are able to use ONLYOFFICE DocSpace right w
 
 **Plugin installation and configuration**
 
-At first, go to your ONLYOFFICE DocSpace ([sign in](https://www.onlyoffice.com/docspace-registration.aspx) / [sign up](https://www.onlyoffice.com/docspace-registration.aspx#login)) -> "Settings -> Developer Tools - > JavaScript SDK". There,  enter your WordPress site address in the "Embed DocSpace as iframe" section.
+At first, go to your ONLYOFFICE DocSpace ([sign in](https://www.onlyoffice.com/docspace-registration.aspx) / [sign up](https://www.onlyoffice.com/docspace-registration.aspx#login)) -> "Developer Tools -> Embed SDK". There, add your WordPress site address to the list of allowed domains.
 
 A WordPress administrator can install the plugin via the Marketplace: [https://wordpress.com/plugins/onlyoffice-docspace](https://wordpress.com/plugins/onlyoffice-docspace).
 
@@ -117,7 +117,7 @@ On the frontend, the following DocSpace elements are inserted:
 
 = How to configure the plugin? =
 
-At first, go to your ONLYOFFICE DocSpace, switch to the Developer Tools and enter your WordPress URL in the JavaScript SDK section. Then, open your WordPress and enter the DocSpace address in the plugin's connection settings. Once connected, the "Log in as DocSpace Admin" option appears; the admin must log in here. Successful authorization also activates an optional User Export option.
+At first, go to your ONLYOFFICE DocSpace, switch to the Developer Tools and enter your WordPress URL in the Embed SDK section. Then, open your WordPress and enter the DocSpace address in the plugin's connection settings. Once connected, the "Log in as DocSpace Admin" option appears; the admin must log in here. Successful authorization also activates an optional User Export option.
 
 = What is ONLYOFFICE DocSpace? =
 
