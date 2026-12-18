@@ -15,7 +15,7 @@ This plugin enables users to access ONLYOFFICE DocSpace, a room-based collaborat
 
 ## Plugin installation and configuration
 
-At first, go to your ONLYOFFICE DocSpace ([sign in](https://www.onlyoffice.com/docspace-registration#login) / [sign up](https://www.onlyoffice.com/docspace-registration)) -> **Settings -> Developer Tools - > JavaScript SDK**. There,  enter your WordPress site address in the *Embed DocSpace as iframe* section.
+At first, go to your ONLYOFFICE DocSpace ([sign in](https://www.onlyoffice.com/docspace-registration#login) / [sign up](https://www.onlyoffice.com/docspace-registration)) -> **Developer Tools -> Embed SDK**. There, add your WordPress site address to the list of allowed domains.
 
 A WordPress administrator can install the plugin via the Marketplace: [wordpress.com/plugins/onlyoffice-docspace](https://wordpress.com/plugins/onlyoffice-docspace).
 

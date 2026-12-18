@@ -1,7 +1,12 @@
 # Change Log
 
+## [Unreleased]
 ## Added
 - support for two-factor authentication when connecting to ONLYOFFICE DocSpace
+
+## Changed
+- the path to the allow list in the connection settings hint: Developer Tools - Embed SDK
+- fixed the Brazilian Portuguese translation of the Select room button
 
 ## 3.1.0
 ## Added

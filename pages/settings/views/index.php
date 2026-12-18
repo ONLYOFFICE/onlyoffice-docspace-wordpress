@@ -54,7 +54,7 @@
 					<p>
 						<?php
 						echo wp_kses(
-							__( 'Before connecting the plugin, please go to the <b>DocSpace Settings - Developer tools - JavaScript SDK</b> and add your WordPress address to the allow list:', 'onlyoffice-docspace' ),
+							__( 'Before connecting the plugin, please go to <b>Developer Tools - Embed SDK</b> in ONLYOFFICE Apps and add your WordPress address to the allow list:', 'onlyoffice-docspace' ),
 							array(
 								'b' => array(
 									'class' => array(),

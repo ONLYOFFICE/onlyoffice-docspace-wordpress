@@ -31,7 +31,7 @@ composer translations             # build .mo and JS .json translations (gitigno
 
 CaptainHook enforces Conventional Commits on `commit-msg` and runs `composer phpcs` on `pre-commit`. CI runs the linters in `.github/workflows/lint.yml`; read it for the PHP and Node versions.
 
-Runtime behaviour depends on a live DocSpace portal and the JS SDK in a browser, so lints don't show that a change works. The WordPress site's origin must be in the portal's *Developer Tools → JavaScript SDK* allow list.
+Runtime behaviour depends on a live DocSpace portal and the JS SDK in a browser, so lints don't show that a change works. The WordPress site's origin must be in the portal's *Developer Tools → Embed SDK* allow list.
 
 ## Structure
 

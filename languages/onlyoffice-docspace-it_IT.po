@@ -260,8 +260,8 @@ msgid "Connection settings"
 msgstr "Impostazioni di connessione"
 
 #: pages/settings/views/index.php:57
-msgid "Before connecting the plugin, please go to the <b>DocSpace Settings - Developer tools - JavaScript SDK</b> and add your WordPress address to the allow list:"
-msgstr "Prima di connettere il plugin, vai su <b>Impostazioni DocSpace - Strumenti per sviluppatori - JavaScript SDK</b> e aggiungi l'indirizzo di WordPress alla lista consentita:"
+msgid "Before connecting the plugin, please go to <b>Developer Tools - Embed SDK</b> in ONLYOFFICE Apps and add your WordPress address to the allow list:"
+msgstr "Prima di connettere il plugin, vai su <b>Strumenti di sviluppo - SDK di incorporamento</b> in ONLYOFFICE Apps e aggiungi l'indirizzo di WordPress alla lista consentita:"
 
 #: pages/settings/views/index.php:78
 msgid "DocSpace Portal Address"
